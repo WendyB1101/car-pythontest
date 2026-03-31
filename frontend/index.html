@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoMarket — Find Your Perfect Car</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <i class="fas fa-car"></i> AutoMarket
+    </div>
+    <div class="nav-links">
+      <a href="#cars-section">Cars</a>
+      <a href="#about-us">About</a>
+    </div>
+    <div class="nav-right">
+      <select class="top-select">
+        <option>🇺🇸 EN</option>
+        <option>🇷🇺 RU</option>
+        <option>🇸🇦 AR</option>
+        <option>🇨🇳 CN</option>
+      </select>
+      <select class="top-select">
+        <option>USD $</option>
+        <option>EUR €</option>
+        <option>KRW ₩</option>
+        <option>AED د.إ</option>
+      </select>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <button id="dark-mode-toggle" class="icon-btn" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80" class="hero-bg" alt="" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Find Your <span class="accent">Perfect Car</span></h1>
+      <p>Explore the best selection of cars from ENCAR</p>
+      <div class="search-wrap">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="search-bar" placeholder="Search by brand or model..." />
+      </div>
+    </div>
+  </header>
+
+  <!-- Filters -->
+  <section class="filters-bar" id="cars-section">
+    <div class="filters-inner">
+      <select id="brand-filter"><option value="">All Brands</option></select>
+      <select id="year-filter"><option value="">All Years</option></select>
+      <select id="price-filter">
+        <option value="">All Prices</option>
+        <option value="0-20000">Under $20,000</option>
+        <option value="20000-40000">$20,000 – $40,000</option>
+        <option value="40000-999999">$40,000+</option>
+      </select>
+      <select id="sort-filter">
+        <option value="">Sort By</option>
+        <option value="price-asc">Price: Low → High</option>
+        <option value="price-desc">Price: High → Low</option>
+        <option value="year-desc">Year: New → Old</option>
+        <option value="year-asc">Year: Old → New</option>
+      </select>
+      <button id="favorites-toggle" class="fav-toggle-btn">
+        <i class="fas fa-heart"></i> Favorites <span id="favorites-badge">0</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Favorites Panel -->
+  <div id="favorites-panel" class="favorites-panel hidden">
+    <div class="fav-header">
+      <h3>Saved Cars</h3>
+      <button id="close-favorites" class="icon-btn"><i class="fas fa-times"></i></button>
+    </div>
+    <div id="favorites-grid" class="fav-grid"></div>
+    <p id="fav-empty" class="fav-empty">No favorites yet.</p>
+  </div>
+
+  <!-- Cars Grid -->
+  <main class="cars-grid" id="cars-grid"></main>
+
+  <!-- About -->
+  <section id="about-us" class="about">
+    <div class="about-inner">
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>Welcome to <strong>AutoMarket</strong>. We provide the latest and most reliable car listings with detailed information and high-quality images. Our mission is to make car hunting fast, easy, and enjoyable.</p>
+        <p>Whether you're looking for your first car or an upgrade, our listings are updated daily so you never miss your dream car.</p>
+        <a href="#cars-section" class="btn-primary">Browse Cars</a>
+      </div>
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1603722595621-5c786a9e40b1?auto=format&fit=crop&w=600&q=60" alt="About AutoMarket" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 AutoMarket. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
